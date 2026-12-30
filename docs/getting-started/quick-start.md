@@ -152,7 +152,7 @@ public sealed partial class Control : UserControl
 dotnet build MyControls.Stories
 
 # Launch Awen pointing at the stories output
-Awen --dir MyControls.Stories/bin/Debug/net10.0/
+Awen --dir MyControls.Stories/bin/Debug/net11.0/
 ```
 
 Your control should appear in the sidebar under **My Controls > Atoms > Buttons > Default**.

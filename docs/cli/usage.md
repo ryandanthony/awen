@@ -28,19 +28,19 @@ Awen --dir <path> [--watch] [--no-watch] [--theme <light|dark>] [--filter <patte
 ### Basic usage
 
 ```bash
-Awen --dir ./MyLib.Stories/bin/Debug/net10.0/
+Awen --dir ./MyLib.Stories/bin/Debug/net11.0/
 ```
 
 ### Dark theme, no hot-reload
 
 ```bash
-Awen --dir ./MyLib.Stories/bin/Debug/net10.0/ --theme dark --no-watch
+Awen --dir ./MyLib.Stories/bin/Debug/net11.0/ --theme dark --no-watch
 ```
 
 ### Filter to a specific group
 
 ```bash
-Awen --dir ./MyLib.Stories/bin/Debug/net10.0/ --filter "Atoms/Buttons"
+Awen --dir ./MyLib.Stories/bin/Debug/net11.0/ --filter "Atoms/Buttons"
 ```
 
 ## How Assembly Scanning Works
