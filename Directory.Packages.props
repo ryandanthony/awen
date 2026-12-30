@@ -5,8 +5,8 @@
 
   <!-- AvaloniaMajor is set in Directory.Build.props (default 11, override with -p:AvaloniaMajor=12). -->
   <PropertyGroup>
-    <AvaloniaVersion Condition="'$(AvaloniaMajor)' == '11'">11.3.23</AvaloniaVersion>
-    <AvaloniaVersion Condition="'$(AvaloniaMajor)' == '12'">12.1.6</AvaloniaVersion>
+    <AvaloniaVersion Condition="'$(AvaloniaMajor)' == '11'">11.3.24</AvaloniaVersion>
+    <AvaloniaVersion Condition="'$(AvaloniaMajor)' == '12'">12.2.2</AvaloniaVersion>
     <!-- Awen.Sdk compiles against the lowest supported Avalonia and accepts any supported major. -->
     <AwenSdkAvaloniaRange>[11.3.23, 13.0.0)</AwenSdkAvaloniaRange>
   </PropertyGroup>

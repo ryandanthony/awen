@@ -175,7 +175,7 @@ jobs:
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: 11.0.x
 
       # Trusted publishing: exchange the GitHub OIDC token for a 1-hour nuget.org API key.
       # Policy on nuget.org: owner ryandanthony, repo awen, workflow build.yml.

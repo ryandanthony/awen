@@ -50,7 +50,7 @@ Or manually:
 
 ```bash
 dotnet build examples/ExampleUI.Stories/ExampleUI.Stories.csproj
-dotnet run --project src/Awen -- --dir examples/ExampleUI.Stories/bin/Debug/net10.0/
+dotnet run --project src/Awen -- --dir examples/ExampleUI.Stories/bin/Debug/net11.0/
 ```
 
 ## ExampleUI Controls

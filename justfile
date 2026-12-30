@@ -22,7 +22,7 @@ build-all:
 # Build example stories and launch the Avalonia 12 host (Awen 2.x) against them.
 app12:
   dotnet build examples/ExampleUI.Stories/ExampleUI.Stories.csproj -p:AvaloniaMajor=12
-  dotnet run --project src/Awen -p:AvaloniaMajor=12 -- --dir examples/ExampleUI.Stories/bin/avalonia12/Debug/net10.0/
+  dotnet run --project src/Awen -p:AvaloniaMajor=12 -- --dir examples/ExampleUI.Stories/bin/avalonia12/Debug/net11.0/
 
 # Build all projects in Release mode.
 build-release:
@@ -43,7 +43,7 @@ test-app:
 # Build example stories and launch Awen against them.
 app:
   dotnet build examples/ExampleUI.Stories/ExampleUI.Stories.csproj
-  dotnet run --project src/Awen -- --dir examples/ExampleUI.Stories/bin/Debug/net10.0/
+  dotnet run --project src/Awen -- --dir examples/ExampleUI.Stories/bin/Debug/net11.0/
 
 # Publish self-contained linux binary.
 publish-linux:

@@ -21,7 +21,7 @@ The two lines are released together from the same source, with the same features
 If the versions don't match, Awen won't load the stories. It shows an error like this in the log panel and on the terminal:
 
 ```
-ExampleUI.Stories.dll was built against Avalonia 12.1.6, but this Awen runs Avalonia 11.3.23.
+ExampleUI.Stories.dll was built against Avalonia 12.2.2, but this Awen runs Avalonia 11.3.24.
 Use Awen 2.x for Avalonia 12 stories, e.g. dotnet tool update awen --version "2.*"
 ```
 
@@ -56,22 +56,22 @@ Get the latest release for your platform from [GitHub Releases](https://github.c
 
 ### Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download) (or the version specified in `global.json`)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download) (or the version specified in `global.json`)
 
 ### Clone and Build
 
 ```bash
 git clone https://github.com/ryandanthony/awen.git
 cd awen
-dotnet build                       # Avalonia 11 -> src/Awen/bin/Debug/net10.0/Awen
-dotnet build -p:AvaloniaMajor=12   # Avalonia 12 -> src/Awen/bin/avalonia12/Debug/net10.0/Awen
+dotnet build                       # Avalonia 11 -> src/Awen/bin/Debug/net11.0/Awen
+dotnet build -p:AvaloniaMajor=12   # Avalonia 12 -> src/Awen/bin/avalonia12/Debug/net11.0/Awen
 ```
 
 Both flavors can be built side by side because the Avalonia 12 build uses separate `bin/avalonia12` and `obj/avalonia12` folders.
 
 ## SDK Package
 
-To create stories for your Avalonia controls, add a reference to the **Awen.Sdk** NuGet package in your stories project. There is a single SDK package for both Avalonia versions. It depends on Avalonia `>= 11.3.23` and `< 13`, so your project's own Avalonia reference decides which version is used.
+To create stories for your Avalonia controls, add a reference to the **Awen.Sdk** NuGet package in your stories project. There is a single SDK package for both Avalonia versions. It depends on Avalonia `>= 11.3.23` and `< 13`, so your project's own Avalonia reference decides which version is used. The SDK targets both `net10.0` and `net11.0`, so story projects on .NET 10 or .NET 11 can use it. The Awen host itself runs on .NET 11.
 
 ```xml
 <PackageReference Include="Awen.Sdk" />
